@@ -1,8 +1,8 @@
-version: 1.7.0
+version: 1.7.1
 files:
-  - url: CalendarWidget-Setup-1.7.0.exe
-    sha512: gTsaIzJS4Ljxc3hQ0M9JQs90yr5eRN94ZEuQlcmpsp9bfdhSwNl5enr3AW4HyljCMqMVtA6AmhEU0GyJ44Oh3A==
-    size: 82274222
-path: CalendarWidget-Setup-1.7.0.exe
-sha512: gTsaIzJS4Ljxc3hQ0M9JQs90yr5eRN94ZEuQlcmpsp9bfdhSwNl5enr3AW4HyljCMqMVtA6AmhEU0GyJ44Oh3A==
-releaseDate: '2026-11-13T17:16:57.911Z'
+  - url: CalendarWidget-Setup-1.7.1.exe
+    sha512: 6d9xNlcNXU+GZkuKucuua2Ku54u8FLENqVnfrfq8FlYFqCTcn89DqpkMRmYjbbobJLPxCUWTyQy3Y14L/o4NyA==
+    size: 82265024
+path: CalendarWidget-Setup-1.7.1.exe
+sha512: 6d9xNlcNXU+GZkuKucuua2Ku54u8FLENqVnfrfq8FlYFqCTcn89DqpkMRmYjbbobJLPxCUWTyQy3Y14L/o4NyA==
+releaseDate: '2026-12-30T10:56:04.138Z'
